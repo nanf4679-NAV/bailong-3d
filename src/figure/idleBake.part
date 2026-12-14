@@ -1,0 +1,44 @@
+import bakeFS from 'node:fs';
+{
+const output=fs=>bakeFS.openSync('anim'+fs,'w');
+const capture=(fd,a)=>bakeFS.writeSync(fd,Buffer.from(a.buffer,a.byteOffset,a.byteLength));
+const staticFile=output('Static.bin'),motionFile=output('Motion.bin');
+const info={count:1081,n:nextBone,fw:fabricW,fh:fabricH,channels:[],shapes:[],parts:[],bones:rigBones.map(b=>b.name),strands:strands.map(c=>[c.first,c.N,c.tail?8:c.fringe?1:2])};
+for(let i=0;i<expressionBuffers.length;i+=2){
+ const {rest,obj,keys}=expressionBuffers[i],other=expressionBuffers[i+1];
+ if(other.obj!==obj)throw Error('different objects');
+ info.shapes.push({name:obj.name,parent:obj.parent.name,n:rest.length/3,k:keys.map(a=>a.key)});
+ capture(staticFile,rest);
+ for(let j=0;j<keys.length;j++){capture(staticFile,keys[j].delta);capture(staticFile,other.keys[j].delta)}
+}
+for(const obj of root.children){
+ const reg=obj.userData.region;if(![1,2,3,4,8].includes(reg))continue;
+ const a=obj.geometry.attributes;
+ info.parts.push({n:a.position.count,reg});
+ capture(staticFile,a.position.array);capture(staticFile,a.joints.array);
+}
+console.log('targets',info.shapes.map(s=>s.name).join(','),'vertices',info.parts.reduce((v,i)=>v+i.n,0),info.n);
+bakeFS.writeFileSync('animSettings.json',JSON.stringify(info));
+bakeFS.closeSync(staticFile);
+const bonesFlat=new Float32Array(16*poseMatrices.length);
+const chest=jointMap.UpperChest;
+for(let frame=0;frame<=1080;frame++){
+ const t=frame/30,d=idleSample(t);idleApply(d);
+ const w=clamp(min(t,36-t)/1.65)*.92;
+ breeze.value=w;rhythm.value=t;
+ if(frame)motionStep(1/30);
+ for(let j=0;j<poseMatrices.length;j++)poseMatrices[j].toArray(bonesFlat,16*j);
+ capture(motionFile,bonesFlat);
+ const spirit=companionFrame.value.clone();
+ spirit.elements[12]+=.033*w*sin(1.29*t+.38);
+ spirit.elements[13]+=.051*w*cos(1.97*t);
+ spirit.premultiply(poseMatrices[chest]);
+ capture(motionFile,new Float32Array([...spirit.elements,d.lid,...d.eyes]));
+ if(frame%3===0){
+   capture(motionFile,boneData.subarray(0,12*nextBone));
+   capture(motionFile,fabricPixels.subarray(0,4*fabricW*fabricH))
+ }
+ if(frame%180===0)console.log('bake',frame)
+}
+bakeFS.closeSync(motionFile)
+}

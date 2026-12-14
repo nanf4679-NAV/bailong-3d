@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>白龙娘 · 互动手办</title>
+<style>
+:root{font-family:"Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;color:#f9f6ff;background:#25253f;font-size:14px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
+html,body{margin:0;width:100%;height:100%;overflow:hidden}
+body{height:100dvh;background:radial-gradient(ellipse at 46% 38%,#78769a,#282641)}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab;outline:none}canvas:active{cursor:grabbing}
+header,footer,aside,.group{display:flex;align-items:center}
+header,footer,aside,#guide,#touch,#show{position:fixed;z-index:2}
+header{top:max(26px,env(safe-area-inset-top));left:32px;gap:14px;pointer-events:none;text-shadow:0 2px 14px #1e1c4088}
+header svg{width:40px;height:40px;color:#e6e4ff;stroke-width:1.2}
+h1{margin:0;font:600 26px/1.2 "Songti SC","SimSun",serif;letter-spacing:.19em}
+aside{right:26px;top:max(22px,env(safe-area-inset-top));gap:9px}
+button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:41px;min-height:40px;border:0;border-radius:32px;cursor:pointer;background:none;padding:0 13px;color:inherit;font:inherit;font-size:13px;letter-spacing:.04em;white-space:nowrap;transition:background .18s,transform .18s}
+button:focus-visible{outline-offset:3px;outline:2px solid white}
+button:hover{background:#eee9ff21}
+button:active{transform:scale(.97)}button:disabled{opacity:.4;cursor:default}
+button[aria-pressed=true]{background:#f2f0ff;color:#333153;box-shadow:0 2px 12px #221c3914}
+button svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none}
+footer{bottom:max(23px,env(safe-area-inset-bottom));left:50%;translate:-50% 0;gap:10px}
+.group,aside button,#show{background:#23233e9c;backdrop-filter:blur(22px);border:1px solid #e3dbff38;box-shadow:0 6px 24px #1a1b3b2d;border-radius:32px}
+.group{padding:5px;gap:3px}
+.ico{width:40px;padding:0}
+em{width:1px;height:18px;background:#f3eeff33;margin:0 3px}
+#guide{font-size:13px;left:30px;bottom:29px;line-height:1.95;letter-spacing:.045em;pointer-events:none;text-shadow:0 1px 3px #1c1b30}
+#guide b{font-weight:500}#guide span{color:#d0cde2;font-size:12px}
+#touch{display:none;font-size:12px;white-space:nowrap;pointer-events:none;padding:6px 12px;background:#2c2a4bc7;backdrop-filter:blur(9px);border-radius:20px;border:1px solid #e4e4ff40}
+#show{bottom:18px;right:20px;display:none}
+.hide header,.hide footer,.hide aside,.hide #guide,.fixed .ui,[hidden]{display:none!important}
+.hide #show{display:flex;opacity:.35}.hide #show:hover{opacity:1}
+#failure{position:fixed;top:36%;left:50%;transform:translateX(-50%);max-width:86%;line-height:1.7;padding:18px;background:#1c1b30c4;border-radius:16px}
+@media(max-width:1290px){#guide{bottom:89px;left:22px;font-size:12px} #guide span{display:none}}
+@media(max-width:810px){#guide{left:50%;translate:-50% 0;white-space:nowrap;bottom:calc(78px + env(safe-area-inset-bottom));text-align:center}header{top:max(16px,env(safe-area-inset-top));left:18px;gap:9px}h1{font-size:21px}header svg{width:33px;height:33px}aside{top:max(12px,env(safe-area-inset-top));right:14px;gap:6px}
+footer{bottom:calc(14px + env(safe-area-inset-bottom));gap:6px}.group{padding:4px;gap:1px}button{min-width:35px;min-height:36px;font-size:12px;padding:0 10px}.ico{width:36px}aside span{display:none}aside button{width:36px;padding:0}}
+@media(max-width:405px){button{padding:0 7px}.group{padding:3px}em{margin:0}.group button{min-width:32px}.ico{width:33px}}
+@media(max-width:350px){#full,#back{display:none}}
+@media(max-height:600px) and (orientation:landscape){#guide{display:none}footer{left:auto;right:12px;translate:none;bottom:12px;flex-direction:column;align-items:flex-end}.group button{min-height:32px;font-size:12px}aside{top:12px;right:12px}header{top:18px;left:18px}.group{padding:3px}}
+#gesture{position:fixed;z-index:3;top:99px;left:25px;width:288px;padding:12px 14px 14px;border-radius:20px;background:#22223eae;box-shadow:0 6px 30px #1a1b3b21;border:1px solid #f3edff30;backdrop-filter:blur(22px)}
+.handRow{display:flex;align-items:center;gap:4px}
+#gesture button{font-size:12px;min-height:30px;padding:0 9px;min-width:0;letter-spacing:0}
+#gesture .handRow:first-child>button:nth-child(-n+2){font-size:13px;padding:0 10px}#gesture .handRow:first-child button{white-space:nowrap}#gesture #extendHand{margin-left:auto;color:#efedff;background:#e0dcff20;border:1px solid #ddd8ff30}
+#gesture .handRow:first-child{border-bottom:1px solid #e6e4ff36;padding-bottom:9px;margin-bottom:9px}
+#gesture #clearHand{color:#eeeaff}
+#gesture #digits button{flex-grow:1;padding:0 6px}
+.scale{font-size:12px;color:#eeeaff;gap:6px;margin-top:9px}
+#gesture #clearDigit{padding:0 5px;margin-left:auto}
+#curl{accent-color:#e9e6ff;width:132px;margin:0;cursor:ew-resize;touch-action:none}
+#gesture p{font-size:12px;margin:9px 2px 0;color:#d7daef}
+.hide #gesture,.inHands #guide{display:none}
+@media(max-width:1130px){#gesture{top:auto;bottom:92px;left:50%;translate:-50% 0;width:min(330px,94vw);padding:8px 12px}
+#gesture p{display:none}#gesture .handRow:first-child{padding-bottom:5px;margin-bottom:4px}
+.scale{margin-top:4px}#curl{flex:1;width:86px}}
+@media(max-width:480px){.group{padding:3px;gap:0}footer{gap:4px}footer button{padding:0 6px;min-width:30px}.group button.ico{width:30px;min-width:30px}footer em{display:none}#gesture{bottom:calc(69px + env(safe-area-inset-bottom))}}
+@media(max-width:384px){#back{display:none}footer button{padding:0 5px}#spin svg{display:none}}
+@media(max-height:600px) and (orientation:landscape){#gesture{bottom:12px;left:12px;translate:none;width:254px;padding:6px 8px}#gesture p{display:none}#gesture button{padding:0 4px;font-size:11px;min-height:25px}#gesture #digits button{padding:0 3px}#gesture input{width:88px}}
+
+#posePanel{position:fixed;top:99px;left:25px;z-index:4;width:258px;padding:14px 16px;border-radius:20px;background:#22223ec7;color:#f9f7ff;box-shadow:0 6px 30px #1a1b3b21;border:1px solid #f3edff30;backdrop-filter:blur(22px)}
+.rigrow{display:flex;align-items:center;justify-content:space-between;gap:3px}
+#posePanel button,#gesture .poses button{background:#d8d8ff20;border:1px solid #e9e5ff23;font-size:12px;min-height:28px;padding:0 10px}
+#posePanel small{display:block;line-height:1.65;color:#dcdaf0;font-size:11px;margin-top:10px}
+#posePanel strong{font-size:15px;margin-right:auto}
+#jointPicker{width:100%;padding:7px 10px;margin:11px 0 5px;background:#454460;border:1px solid #ddddfc44;border-radius:9px;color:white;font:inherit;font-size:14px}
+#axisList label{display:flex;justify-content:space-between;align-items:center;margin:10px 0;font-size:12px}
+#axisList input{width:60%;accent-color:#e9e5ff;touch-action:none}
+#axisList output{width:36px;text-align:right}
+.inPose #guide,.hide #posePanel{display:none}
+#gesture .poses{margin-top:7px;display:flex;gap:7px}
+#gesture .poses button{flex:1}
+@media(max-width:900px){#posePanel{top:76px;left:10px;width:211px;padding:10px}#posePanel small{display:none}#posePanel button{font-size:11px;padding:0 6px}}
+@media(max-width:640px){#posePanel{top:auto;bottom:70px;left:50%;translate:-50% 0;width:min(310px,96vw)}#axisList label{margin:4px 0}#jointPicker{margin:5px 0;padding:4px}#back{display:none}}
+@media(max-width:390px){#spin svg{display:none}footer .group button:not(.ico){padding-inline:5px}}
+@media(max-width:354px){footer .group button:not(.ico){padding-inline:3px;min-width:32px;font-size:12px}footer .group{padding:2px}}
+@media(max-height:600px) and (orientation:landscape){#posePanel{top:57px;bottom:auto;left:8px;translate:none;width:210px;padding:8px}#posePanel small{display:none}}
+
+#posePanel #drawRig[aria-pressed=true]{background:#b7f2ed;color:#202342}#posePanel .rigrow:first-child button{padding:0 7px}
+@media(max-width:640px){.inPose #posePanel{top:68px;bottom:auto;left:9px;translate:none;width:196px}.inPose #posePanel button{font-size:10px;padding:0 4px}#posePanel strong{display:none}#posePanel #axisList input{width:54%}.inPose #posePanel .rigrow:first-child button{padding:0 5px}}
+@media(max-width:480px){#gesture{padding:6px 9px}#gesture .poses{margin-top:4px}#gesture .poses button{min-height:26px}#gesture button{min-height:27px}}
+
+#studyLabel{height:33px;position:relative;display:flex;align-items:center;gap:7px;letter-spacing:.07em;font-size:13px;line-height:1;padding:0 11px;color:#fff;pointer-events:auto;border:1px solid #ffffff50;border-radius:24px;background:#23233e62;backdrop-filter:blur(14px)}
+#studyLabel:hover{background:#36365da8}#studyLabel:focus-within{outline:2px solid white;outline-offset:3px}
+#studyLabel svg{width:12px;height:12px;color:#f1edff;stroke:currentColor;fill:none;stroke-width:1.5}
+#studyPick{cursor:pointer;opacity:0;position:absolute;inset:0;width:100%;height:100%;font:inherit;color:#35334f;background:#f7f7ff}
+@media(max-width:810px){#studyLabel{font-size:12px;height:28px;gap:4px;padding:0 7px}}
+@media(max-width:440px){header{left:12px;gap:6px}header h1{font-size:18px;letter-spacing:.06em}header>svg{width:26px;height:26px}aside{gap:4px;right:9px}aside button{width:33px;min-width:33px;height:33px;min-height:33px}}
+@media(max-width:365px){header>svg{display:none}}
+.inStudy #guide{display:none}
+#loading{position:fixed;z-index:4;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:radial-gradient(ellipse at 48% 40%,#9795b9,#43436c);letter-spacing:.12em;pointer-events:none;color:#f9f7ff}
+#loading svg{width:54px;height:54px;stroke-width:1.05;animation:turn 7s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#loading svg{animation:none}}
+#idleControls,#cueLabel{display:flex;align-items:center;gap:5px;pointer-events:auto;position:relative}
+#idleControls{height:33px;background:#23233e62;backdrop-filter:blur(14px);border:1px solid #ffffff50;border-radius:32px;gap:0;font-size:13px;letter-spacing:.07em}
+#idleToggle{padding:0 10px;min-height:31px;height:100%;gap:5px;font-size:inherit}
+#idleToggle svg{width:12px;height:12px;color:inherit;fill:currentColor;stroke:none}
+#idleToggle[aria-pressed=true] .muted,#idleToggle[aria-pressed=false] .playing{display:none}
+#cueLabel{padding:0 10px;height:100%;color:white;border-radius:24px}
+#cueLabel svg{width:12px;height:12px;color:#f1edff;stroke:currentColor;fill:none;stroke-width:1.5}
+#cueLabel:hover{background:#eee9ff21}#cueLabel:focus-within{outline:2px solid white;outline-offset:3px}
+#idlePick{cursor:pointer;opacity:0;position:absolute;inset:0;width:100%;height:100%;font:inherit;color:#35334f;background:#f7f7ff}
+#idlePick:disabled{cursor:default}#cueLabel:has(:disabled) svg{opacity:.3}
+@media(max-width:990px){#idleControls{position:absolute;left:0;top:calc(100% + 7px);font-size:12px;height:29px}#idleToggle{min-height:27px;padding:0 8px}#cueLabel{padding:0 8px}}
+@media(max-width:610px){.inPose #idleControls,.inHands #idleControls{display:none}}
+</style></head><body>
+<canvas aria-label="白龙娘全身三维模型。按 4 或 5 查看双手，拖动手指可弯曲。轻拨发束，拖动龙尾、衣袖、裙摆或身体。拖动空白处旋转。" tabindex="0"></canvas>
+<header class="ui"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor"><defs><path id="petal" d="M22 24C17 21 14 14 16 9Q18 4 22 2Q32 9 28 16Q25 21 17 22"/></defs><g transform="translate(22 22)"><g transform="translate(-22 -22)"><use href="#petal"/><use href="#petal" transform="rotate(60,22,22)"/><use href="#petal" transform="rotate(120,22,22)"/><use href="#petal" transform="rotate(180,22,22)"/><use href="#petal" transform="rotate(240,22,22)"/><use href="#petal" transform="rotate(300,22,22)"/></g></g></svg><h1>白龙娘</h1><label id="studyLabel">细节<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.8 4.2L6 8.4l4.2-4.2"/></svg><select id="studyPick" aria-label="近景与渲染风格"><option value="" disabled selected>选择近景</option><option value="portrait">面部精雕　V</option><option value="comb">拨发近景</option><option value="cascades">腰侧发尾</option><option value="hem">垂袖近景</option><option value="tidy">理顺头发</option><option value="gaze">龙角与眼睛　7</option><option value="sash">腰间刺绣　8</option><option value="pearl">龙翼与鳞尾　9</option><option value="shoe">鞋履与脚链　0</option><option id="toneSwitch" value="ink">切换到柔光　T</option></select></label><div id="idleControls"><button id="idleToggle" type="button" aria-pressed="true" title="停止待机（I）" aria-label="停止待机（I）"><svg viewBox="0 0 14 14" aria-hidden="true"><path class="playing" d="M3.3 2.4H6v9.2H3.3zM8 2.4h2.7v9.2H8z"/><path class="muted" d="M3 1.7 12 7l-9 5.3z"/></svg>待机</button><label id="cueLabel"><span id="idleName">逗云</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.8 4.2L6 8.4l4.2-4.2"/></svg><select id="idlePick" aria-label="点播待机动作"><option value="" disabled selected>选择动作</option><option value="0">掌心逗云</option><option value="1">舒展双翼</option><option value="2">侧耳回望</option><option value="3">低头致意</option></select></label></div></header>
+<aside class="ui">
+<button id="life" title="环境微风与呼吸 · 待机关闭时自然眨眼" aria-label="微风与呼吸" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 8h9a3 3 0 1 0-3-3M2 12h17a2.5 2.5 0 1 0-2.5-2.5M4 16h9a3 3 0 1 1-3 3"/></svg><span>微风</span></button>
+<button id="hold" title="定姿（P）· 松手后保持，关闭后恢复运动" aria-label="定姿" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m15 3 6 6-2 2-1-.8-4.2 5 .4 3.1-1.1 1.1-8.5-8.5 1.1-1.1 3.1.4 5-4.2-.8-1zM9 15l-6 6"/></svg><span>定姿</span></button>
+<button id="save" class="ico" title="保存当前画面（S）" aria-label="保存当前画面"><svg viewBox="0 0 24 24"><path d="M4 7h4l1.3-2.7h5.4L16 7h4a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z"/><circle cx="12" cy="13" r="4"/></svg></button>
+<button id="clean" class="ico" title="收起界面（H）" aria-label="收起界面"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15h18"/></svg></button>
+<button id="full" class="ico" title="全屏（F）" aria-label="切换全屏"><svg viewBox="0 0 24 24"><path d="M3 9V4h6M15 4h6v5M21 15v5h-6M9 20H3v-5"/></svg></button></aside>
+<div id="guide" class="ui"><b>轻拨发梢 · 提起袖角 · 拖动手指摆姿</b><br><span>拖动空白处旋转 · 滚轮缩放 · 右键平移</span></div>
+<section class="ui" id="gesture" aria-label="手指控制" hidden>
+ <div class="handRow"><button id="focusR" title="画面左侧 · 4">右手</button><button id="focusL" title="画面右侧 · 5">左手</button>
+ <button id="extendHand" title="伸展当前手的五指并转到观察角度">展手</button><button id="clearHand" title="还原这只手">整手复位</button></div>
+ <div id="digits" class="handRow"></div>
+ <div class="handRow scale"><span>伸</span><input id="curl" type="range" min="-100" max="100" step="1" value="0" aria-label="手指弯曲"><span>屈</span>
+ <button id="clearDigit" title="还原选中的手指">单指复位</button></div>
+ <div class="poses"><button id="tuck">收拇指</button><button id="friendly">友好手势</button></div><p>拖指尖屈伸，松手保持，双击单指复位</p>
+</section>
+
+<section class="ui" id="posePanel" hidden>
+<div class="rigrow"><strong>关节</strong><button id="drawRig" aria-pressed="true">骨架线</button><button id="legTest">试屈膝</button><button id="poseExit" aria-label="关闭关节面板">×</button></div>
+<select id="jointPicker" aria-label="选择关节"></select>
+<div id="axisList"></div>
+<div class="rigrow"><button id="axisClear">当前关节复位</button><button id="jointsClear">全身复位</button></div>
+<small>可拖动关节点或身体，上下屈伸，左右侧摆。<br>切换素体可看清裙下双腿。</small>
+</section>
+
+<footer class="ui">
+<div class="group"><button id="all" aria-pressed="true">全身</button><button id="face" title="2 半身 · V 面部 · 7 龙角与眼睛 · 8 腰饰 · 9 翼尾 · 0 鞋履" aria-pressed="false">半身</button><button id="hands" title="双手近景（4 / 5）" aria-pressed="false">手部</button><button id="jointMode" title="全身关节（6）" aria-pressed="false">骨骼</button><button id="back" aria-pressed="false">背面</button><button id="form" title="独立素体检查（B）" aria-pressed="false">素体</button><em></em><button id="spin" title="自动旋转（空格）" aria-label="自动旋转" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9c-4 3-1 8 8 8s12-5 8-8M8 5l-4 4 5 2M12 9v4m0 7v1"/></svg>转台</button></div>
+<div class="group"><button class="ico" id="zoomout" title="缩小" aria-label="缩小"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><button class="ico" id="zoomin" title="放大" aria-label="放大"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button><em></em><button class="ico" id="reset" title="复位（R）" aria-label="复位"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M4 9a8.5 8.5 0 1 1 1 8"/></svg></button></div></footer>
+<div id="touch" class="ui"></div>
+<button id="show" class="ui ico" title="显示界面（H）" aria-label="显示界面"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></svg></button>
+<div id="loading" role="status"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" aria-hidden="true"><use href="#petal"/><use href="#petal" transform="rotate(60 22 22)"/><use href="#petal" transform="rotate(120 22 22)"/><use href="#petal" transform="rotate(180 22 22)"/><use href="#petal" transform="rotate(240 22 22)"/><use href="#petal" transform="rotate(300 22 22)"/></svg>正在加载白龙娘模型</div>
+<div id="failure" hidden>当前浏览器无法启动 3D 预览。请使用开启硬件加速的 Chrome 或 Edge，或直接在 Blender 中打开模型。</div>
+<script>function failed(){if(!window.ready){document.getElementById('loading').hidden=true;document.getElementById('failure').hidden=false}}addEventListener('error',failed);addEventListener('unhandledrejection',failed);</script></body></html>

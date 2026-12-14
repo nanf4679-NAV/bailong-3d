@@ -1,0 +1,14 @@
+node_modules/
+outputs/
+src/figure/anim*.bin
+src/figure/animSettings.json
+src/figure/idleLab.mjs
+src/figure/sculpt.mjs
+src/figure/viewer.html
+src/figure/bindinfo.json
+src/figure/*.glb
+src/figure/*.blend*
+**/__pycache__/
+*.log
+.venv/
+.DS_Store

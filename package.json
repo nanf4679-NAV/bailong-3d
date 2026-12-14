@@ -1,0 +1,20 @@
+{
+  "name": "bailong-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "白龙娘 · Procedural 3D character, rig, bloom-free cel renderer and interactive idle",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node pipeline.cjs web",
+    "export": "node pipeline.cjs glb",
+    "studio": "node pipeline.cjs blend",
+    "verify": "node pipeline.cjs verify",
+    "all": "node pipeline.cjs all"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}

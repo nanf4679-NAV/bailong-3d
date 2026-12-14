@@ -1,0 +1,10 @@
+const figure=group(null,'Bailong');
+const body=group(figure,'Figure');
+const head=group(body,'Head',-.078,6.365,.073);
+head.rotation.order='YXZ';head.rotation.set(.017,-.132,.282);
+const form=foundation(body);makeFace(head);makeHorns(head);makeHair(head,body);
+if(typeof costume==='function')costume(body);
+if(typeof arms==='function')arms(body);
+if(typeof dragon==='function')dragon(body);
+if(typeof stand==='function')stand(figure);
+figure.updateMatrixWorld(true);
