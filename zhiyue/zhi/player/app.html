@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>织月 v021 · 镜海潮生 · GPT 白龙娘 MMD</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#101b3a">
+<meta name="referrer" content="no-referrer">
+<style>/*styles*/</style>
+</head>
+<body data-mode="stage">
+<!--sprite-->
+<canvas id="stage" tabindex="0" aria-label="GPT 白龙娘的实时舞台，可拖动旋转和缩放"></canvas>
+<audio id="track" preload="auto" src="__MUSIC__"></audio>
+<div id="splash">
+  <div class="awakening"><i></i>{i:crest}</div><strong>镜海潮生</strong>
+  <div class="horizon"><i></i></div><span id="stateText">正在唤醒白龙娘</span>
+  <button id="retry" onclick="location.reload()" hidden>重新加载</button>
+</div>
+<script>
+function sceneError(e){
+ var m=document.getElementById('stateText');
+ if(!m||document.getElementById('splash').hidden)return;
+ m.innerText='启动遇到问题，请用新版 Chrome 或 Edge 打开，并启用硬件加速';
+ document.getElementById('retry').hidden=false;window.stopError=true
+}
+window.addEventListener('error',sceneError);
+</script>
+<div id="jointMap" class="hud"></div>
+<header id="top" class="hud">
+ <div class="seal" id="brand">{i:crest}<div><h1>镜海潮生</h1><span>GPT <b>·</b> 白龙娘 MMD　021</span></div></div>
+ <nav id="modes" aria-label="工作模式">
+   <button data-mode="stage" aria-pressed="true"><span>舞台</span></button>
+   <button data-mode="compose" aria-pressed="false"><span>编舞</span></button>
+   <button data-mode="pose" aria-pressed="false"><span>调姿</span></button>
+   <button id="loomTab" aria-pressed="false" title="织物与发丝互动 U"><span>织月</span></button>
+ </nav>
+ <div id="tools">
+  <button data-go="clean" id="hideUI" title="隐藏界面 H" aria-label="隐藏界面">{i:eye}</button>
+  <button data-go="photo" id="shot" title="保存纯净画面 P" aria-label="拍照">{i:camera}</button>
+  <button data-panel="record" id="record" title="录制与导出" aria-label="录制与导出">{i:camera2}</button>
+  <i></i>
+  <button data-panel="settings" title="设置" aria-label="设置" id="settings">{i:settings}</button>
+  <button data-go="full" id="full" title="全屏 F" aria-label="全屏">{i:full}</button>
+ </div>
+</header>
+<main class="hud" id="surface">
+ <div id="leftSide">
+  <button class="skySwitch" data-panel="scene" aria-label="选择舞台" title="选择舞台 B"><span id="skyIcon">{i:moon}</span><span id="skyName">月阙</span>{i:down}</button>
+  <button title="回到初始位置 R" aria-label="回到起点" data-go="home" class="homeBtn">{i:reset}<span>归位</span></button>
+ </div>
+ <div id="steps" aria-label="快捷动作"></div>
+ <div id="moveHelp">
+   <button data-panel="help" class="keyHelp" aria-label="操作说明">{i:help}<span>操作</span></button>
+   <div class="keyRow" id="keyRow">
+     <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>移动</span></div>
+     <div><kbd>Q</kbd><kbd>E</kbd><span>转身</span></div>
+     <div><kbd class="space">空格</kbd><span>跃起</span></div>
+   </div>
+ </div>
+ <div id="mobileControls"><div id="pad" aria-label="摇杆"><i></i><b></b></div><button data-step="jump" title="跃起">{i:jump}</button></div>
+ <div id="cue" aria-live="polite"><b></b><span></span><b></b></div>
+ <div class="cornerTools" id="cornerTools">
+   <button data-go="live" id="controlLive">{i:hand}<span>自由操控</span></button>
+   <button data-panel="view" id="camBtn" aria-label="切换镜头" title="选择镜头 C">{i:hero}<span>半身</span>{i:down}</button>
+ </div>
+</main>
+<section id="loom" class="hud" aria-label="织月 · 衣料与发丝" hidden></section>
+<div id="panes" class="hud"></div>
+<div id="toolbar" class="hud">
+ <div class="transport">
+   <button id="play" data-go="play" aria-label="播放" title="播放舞曲 Enter">{i:play}</button>
+   <div id="scoreName">
+    <button data-panel="track" title="选择舞曲或导入动作"><strong id="titleSong">镜海潮生</strong>{i:down}</button>
+    <div id="clockLine"><span id="time">00:00</span><i>/</i><span id="duration">01:20</span></div>
+   </div>
+ </div>
+ <div id="trackStrip">
+  <div id="sections"></div>
+  <div id="timeline" tabindex="0" role="slider" aria-label="时间轴" aria-valuemin="0" aria-valuemax="80" aria-valuenow="0">
+    <canvas id="waveform"></canvas><div id="trackLine"><i id="advanced"></i><div id="ticks"></div><b id="head"></b></div>
+    <span id="railTip"></span>
+  </div>
+ </div>
+ <div id="sound">
+   <button data-go="repeat" id="repeat" aria-label="循环播放" aria-pressed="false" title="循环">{i:repeat}</button>
+   <button data-panel="speed" id="rate" title="播放速度" aria-label="播放速度">1.0×</button>
+   <i></i>
+   <button data-go="volume" id="audioBtn" title="静音 M" aria-label="静音">{i:volume}</button>
+   <input type="range" id="audioLevel" min="0" max="100" value="78" aria-label="音量">
+ </div>
+ <div id="poseBar"><button data-go="savePose">{i:add}存入编舞</button><button data-go="keyCam" title="保留当前镜头和角色坐标">{i:camera}连镜头保存</button></div>
+</div>
+<div id="floaters" class="hud"></div>
+<div id="shade" class="hud"></div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<div id="dragTag"></div>
+<button id="comeBack" title="显示界面 H" aria-label="显示界面" data-go="show">{i:eye}</button>
+<button id="recStop" title="停止录制 V" data-go="stop" hidden>{i:stop}<span>00:00</span></button>
+<div id="flash"></div>
+<input type="file" id="inputMotion" accept=".vmd,.json" hidden>
+<input type="file" id="inputAudio" accept="audio/*,.wav,.m4a,.aac,.mp3,.ogg,.flac" hidden>
+<input type="file" id="inputSequence" accept=".json" hidden>
+<noscript>请在启用了 JavaScript 和 WebGL 2 的浏览器中打开。</noscript>

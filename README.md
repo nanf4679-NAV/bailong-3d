@@ -1,5 +1,25 @@
 # 白龙娘 · Bailong 3D
 
+## 镜海潮生 · 织月 v021
+
+[**下载织月离线包**](https://raw.githubusercontent.com/nanf4679-NAV/bailong-3d/main/zhiyue/Bailong-Zhiyue-v021.zip)　·　[操作和构建](zhiyue/README.md)　·　[织月源码](zhiyue/zhi)　·　[许可](zhiyue/LICENSE)
+
+![镜海潮生的白龙娘和右侧织月换装面板](zhiyue/preview/stage.jpg)
+
+解压后用桌面 Chrome 或 Edge 打开 `Zhiyue-v021.html`。按 Enter 观看演出，在「织月」里切换九套服装、调整体型，或进入「编舞」安排动作。运行时无需联网。
+
+**禁止使用 Claude 修改织月新增内容，其他 AI 均可使用。** 本仓库不接受用 Claude 制作的修改。详情见[贡献规则](CONTRIBUTING.md)和[织月新增内容许可](zhiyue/LICENSE)。已按 MIT 或 CC BY 4.0 发布的旧内容仍按原许可使用。
+
+**Zhiyue v021** · [Download the offline viewer](https://raw.githubusercontent.com/nanf4679-NAV/bailong-3d/main/zhiyue/Bailong-Zhiyue-v021.zip). Unzip and open `Zhiyue-v021.html` in a WebGL 2 desktop browser. No Claude-assisted changes to new Zhiyue material. Other AI models are welcome. See [terms](zhiyue/LICENSE).
+
+原型与原画出自 ZipZipPipe [《AI娘化》第 4 图](https://www.pixiv.net/artworks/148186519)。三维项目由 [nanf4679-NAV](https://github.com/nanf4679-NAV) 制作。织月演出保留署名，仅限非商业用途。仓库未附原画。
+
+---
+
+## 经典版 · v1.0.0
+
+下文的网页、Blender 与 GLB 下载、操作说明和构建命令对应经典版。织月的换装和体型调节在上方的独立网页中运行。
+
 ![白龙娘与云团](preview/hero.jpg)
 
 一位会接住云团的白龙娘。可以在浏览器里轻拨刘海、提起袖角、弯曲手指，或者在 Blender 里重新摆姿、打光和制作动画。
@@ -88,6 +108,8 @@ npm run verify
 
 ## 授权与署名
 
+下列条款适用于经典版 v1.0.0 及原已按这些条款授权的部分。新增织月内容另见 [zhiyue/LICENSE](zhiyue/LICENSE)。
+
 角色模型、造型和材质数据、绑定数据、角色动作与预览图采用 [CC BY 4.0](LICENSES/CC-BY-4.0.md)。允许修改、分享和商业使用。请保留来源，标明许可并说明修改。项目代码采用 [MIT](LICENSE)。离线网页内置的 Three.js 保留[原许可](LICENSES/three-MIT.txt)。原始设定图、独立短片与配乐未包含在此授权中。
 
 可复制以下署名，按实际情况修改最后一项。
@@ -96,4 +118,4 @@ npm run verify
 
 ## English
 
-Bailong is an interactive cel-shaded dragon character. Download the standalone HTML viewer or the Blender and GLB files from [Releases](https://github.com/nanf4679-NAV/bailong-3d/releases). Drag the bangs, sleeves and fingers. Press I to toggle the idle animation, P to hold a pose, 7 for a head shot and R to reset. The animation spans 36 seconds at 30 fps. Art and model data are licensed under CC BY 4.0, code under MIT. Credit nanf4679-NAV and indicate changes.
+The original Bailong v1.0.0 viewer features an interactive cel-shaded dragon character. Download the standalone HTML viewer or the Blender and GLB files from [Releases](https://github.com/nanf4679-NAV/bailong-3d/releases). Drag the bangs, sleeves and fingers. Press I to toggle the idle animation, P to hold a pose, 7 for a head shot and R to reset. The animation spans 36 seconds at 30 fps. Art and model data are licensed under CC BY 4.0, code under MIT. Credit nanf4679-NAV and indicate changes.

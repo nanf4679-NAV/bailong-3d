@@ -1,0 +1,30 @@
+Zhiyue v021 · 织月新增内容许可
+Copyright (c) 2026 nanf4679-NAV
+https://github.com/nanf4679-NAV/bailong-3d/tree/main/zhiyue
+
+一、适用范围
+本许可适用于 nanf4679-NAV 有权授权、首次随织月发布的新增代码、着色器、交互逻辑、服装和舞台等原创增量，以及这些增量在打包网页中的副本。第三方材料、已有授权的内容和下列例外不在本许可的限制范围内。本文不追溯改变以前授予的任何许可。
+
+二、许可和条件
+在遵守下列条件的前提下，允许免费使用、复制、修改、合并和分发上述新增内容及其衍生作品。
+1. 禁止使用 Anthropic 的 Claude 系列模型生成、改写、重构、修补或以其他方式修改上述新增内容。包括通过 Claude Code、API、代理、IDE 插件、第三方服务等直接或间接使用 Claude 参与修改。禁止将 Claude 生成的修改以手工转录或其他工具转交等方式纳入上述内容。
+2. 允许人工修改，以及使用 Claude 以外的 AI 模型辅助修改。判断依据是实际参与修改的模型。此限制针对修改行为，不限制单纯阅读、运行或不产生修改的分析。
+3. 分发时请保留本许可、版权与署名、原作链接和适用的第三方许可。修改后再分发须说明改动并保留以上条件，不得暗示作者认可改版。
+
+三、独立权利
+原项目中已经按 MIT 许可的代码和按 CC BY 4.0 许可的模型、动作等素材，仍按其原授权使用，不受第二条限制。Three.js 保留其 MIT 许可。以上材料与新版增量组合分发时，各部分分别适用各自条款。
+原型与原画为 ZipZipPipe《AI娘化》第 4 图，https://www.pixiv.net/artworks/148186519 。不含原画文件，不授予原画权利。本演出沿用署名、非商业用途说明。配乐《镜海潮生》及节奏数据仅随本项目及按上述条件修改的非商业演出提供和传递，不单独授予音乐商用、改编或独立再发行权。
+本项目按现状提供，在适用法律允许的范围内不作任何保证，作者不承担因使用引起的损失。中英文有歧义时以中文为准。
+
+Zhiyue v021 · Terms for new contributions
+
+These terms cover original contributions first distributed with Zhiyue that nanf4679-NAV has the right to license, including new code, shaders, interactions, costumes and stage elements, and their copies in the built viewer. They do not change previous grants.
+
+Permission is granted free of charge to use, copy, modify, merge and distribute the covered contributions and derivatives on these conditions.
+1. Do not use any Anthropic Claude model to generate or make changes, rewrites, refactors or patches to the covered contributions. This includes direct or indirect use through Claude Code, APIs, agents, IDEs and third-party services, and incorporating such changes by hand or via another tool.
+2. Human edits and assistance from all other AI models are allowed. The actual model used for edits matters. Reading, running and analysis that produces no edits are outside this restriction.
+3. Keep these terms, credits, copyright notices, source links and applicable third-party licenses. Describe modifications when redistributing and keep these conditions on the covered material. Do not imply endorsement.
+
+Previously licensed MIT code and CC BY 4.0 assets remain available under their original terms, without the restrictions above. Three.js retains its MIT license. Separate terms apply to each component. Illustration by ZipZipPipe, AI娘化, image 4, https://www.pixiv.net/artworks/148186519 . No rights to the illustration are granted. The credited performance is for non-commercial use. The soundtrack and beat data are supplied for use and redistribution with this project and its permitted non-commercial performance variants only. No separate rights to commercialize, adapt or redistribute the music alone are granted.
+
+Provided as is, without warranty or liability to the extent permitted by law. The Chinese text controls in case of discrepancy.

@@ -1,0 +1,13 @@
+镜海潮生 · 织月 v021
+https://github.com/nanf4679-NAV/bailong-3d/tree/main/zhiyue
+
+请先解压，再使用支持 WebGL 2 的 Chrome 或 Edge 打开 Zhiyue-v021.html。
+按 Enter 观看演出，F 全屏，H 隐藏按钮。打开“织月”可换装和调整体型。
+Extract the ZIP and open Zhiyue-v021.html in a WebGL 2 browser. Press Enter to play.
+
+原型与原画为 ZipZipPipe《AI娘化》第 4 图
+https://www.pixiv.net/artworks/148186519
+三维项目由 nanf4679-NAV 制作。配乐《镜海潮生》随非商业演出使用。
+禁止用 Claude 系列模型修改织月新增内容，其他 AI 均可。详见 LICENSE-Zhiyue.txt。
+No Claude-assisted modifications to new Zhiyue material. Other AI models are allowed.
+Previously licensed MIT and CC BY 4.0 material retains its original terms.

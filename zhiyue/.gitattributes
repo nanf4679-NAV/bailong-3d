@@ -1,0 +1,4 @@
+*.m4a binary
+*.zip binary
+*.b64 -diff
+*.json -diff

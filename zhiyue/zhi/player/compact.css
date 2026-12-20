@@ -1,0 +1,170 @@
+@media (min-width:1800px) and (min-height:920px){
+ .drawer,.popover,.modal{font-size:15px}.drawerScroll{padding:23px 26px}
+ #keyRow,.skySwitch,.homeBtn,.keyHelp,#camBtn,#controlLive{font-size:15px}
+ #moveHelp,.cornerTools{bottom:calc(var(--bar) + 26px)}
+ .skySwitch,#camBtn,#controlLive{min-height:43px;padding:0 19px}
+ .tile.small{height:67px}.choiceGrid button,.slider,.switch{font-size:14px}.slider{min-height:42px}
+ .explain{font-size:13px}.minor h3{font-size:16px}.drawerHead h2{font-size:27px}
+}
+@media(max-height:670px) and (min-width:823px){
+ :root{--bar:66px;--hh:61px;--pane:328px}
+ #steps{--sz:clamp(31px,6.5vh,41px);gap:clamp(3px,1.2vh,8px)}
+ #tools{font-size:13px}#steps button strong{font-size:12px}
+ #moveHelp,.cornerTools{bottom:calc(var(--bar) + 11px)}
+ #leftSide{top:calc(var(--hh) + 4px)}
+ #modes{height:43px}#keyRow{gap:12px}
+ #poseBar button{padding:10px 16px;font-size:12px}
+ .drawerHead,.drawerFoot{padding:11px 15px}
+ .drawerScroll{padding:12px 16px}
+ .seal>.ico{width:41px;height:41px}
+ .seal h1{font-size:23px}
+ .tile.small{height:50px}
+ .tabs button{height:28px}
+}
+@media(max-width:1100px){
+ #keyRow{gap:10px;font-size:11px}#moveHelp{gap:8px}
+ #tools{gap:1px;font-size:13px}
+ #camBtn,.skySwitch,#controlLive{font-size:12px;padding:0 12px;min-height:32px}
+ #scoreName{min-width:92px}
+ #scoreName strong{font-size:14px}
+ body[data-mode=pose] #moveHelp{display:none}
+ body[data-mode=pose] #toolbar{max-width:calc(100% - var(--pane) - 45px);justify-content:flex-start}
+ .seal h1{font-size:24px}.seal span{font-size:10px}.seal>.ico{width:43px;height:43px}
+ #sound{gap:2px}#sound i{margin:0 2px}
+}
+@media(max-width:930px){#audioLevel,#sound i,#keyRow>div:last-child{display:none}#modes button{width:76px}.drawer{right:14px}.transport{gap:12px}#toolbar{gap:19px}}
+@media(pointer:coarse){
+ #keyRow{display:none}
+ #mobileControls{display:flex;align-items:center;position:absolute;left:var(--pad);bottom:calc(var(--bar) + 15px);gap:20px}
+ #pad{pointer-events:auto;position:relative;width:85px;height:85px;border:1px solid #defbff5c;background:#0a1d394a;border-radius:50%;touch-action:none;box-shadow:inset 0 0 16px #ccdefa24;backdrop-filter:blur(5px)}
+ #pad:before,#pad:after{content:"";position:absolute;width:1px;top:8%;bottom:8%;background:linear-gradient(transparent,#d8f2ff82 10%,#d8f2ff82 90%,transparent);left:50%}
+ #pad:after{transform:rotate(90deg)}
+ #pad b{position:absolute;width:38px;height:38px;background:radial-gradient(ellipse at 36% 16%,#faf3d596,#8292b96e);border-radius:50%;border:1px solid #fff5d2a6;box-shadow:0 0 15px #071d3c66;top:calc(50% - 19px);left:calc(50% - 19px);z-index:1}
+ #mobileControls button{border:1px solid #fce9bd8c;border-radius:50%;background:#18294c96;color:#ffe5b4;width:44px;aspect-ratio:1;font-size:18px;align-self:flex-end}
+ #moveHelp{top:calc(var(--hh) + 93px);bottom:auto}
+}
+@media(max-width:799px),(max-aspect-ratio:103/100){
+ :root{--pad:16px;--bar:79px;--hh:69px;--round:16px;--pane:clamp(290px,44vw,364px)}
+ #top{padding:0 var(--pad) 27px;height:calc(var(--hh) + 27px)}
+ #tools{font-size:13px;gap:0}
+ #tools i,#tools #full{display:none}
+ #brand{gap:7px}#brand .ico{width:33px;height:33px}
+ #brand h1{font-size:21px;letter-spacing:.06em}#brand span{font-size:9px;letter-spacing:0}
+ #modes{height:40px}#modes button{width:60px;font-size:13px}
+ #steps{--sz:40px;right:var(--pad);gap:11px}
+ #steps button{min-width:0}#steps strong{display:none}
+ #keyRow{display:none}
+ #leftSide{gap:5px;top:var(--hh)}
+ .cornerTools{gap:6px;bottom:calc(var(--bar) + 11px)}
+ #controlLive svg{display:none}#controlLive{font-size:11px;padding:0 9px}
+ #moveHelp{bottom:calc(var(--bar) + 12px);top:auto}
+ .keyHelp{min-height:29px;font-size:11px}
+ #toolbar{gap:18px}
+ #sound button{width:2.3em;height:2.3em}#sound #rate{display:none}
+ #play{width:42px}#scoreName{min-width:81px}
+ #scoreName strong{max-width:14vw}
+ .drawer{bottom:calc(var(--bar) + 9px);right:13px;top:var(--hh)}
+ .drawerHead,.drawerFoot{padding:10px 14px}.drawerScroll{padding:12px 14px}
+ .drawerHead h2{font-size:21px}
+ .drawer .minor{margin:9px 0 6px}
+ .drawer .tabs button{height:27px}
+ .drawer .tileList{gap:5px}
+ .drawer .tile.small{min-height:53px}
+ .drawer .slider{min-height:35px}
+ .drawer .switch{height:37px}
+ #poseBar button{font-size:12px;padding:10px 12px}
+ body[data-mode=pose] .cornerTools,body[data-mode=pose] #moveHelp{bottom:78px}
+ body[data-mode=pose] #toolbar{bottom:7px}
+ .helpBody{grid-template-columns:1fr}
+ .credit{padding:12px 16px;font-size:10px}
+}
+@media(max-width:670px),(max-aspect-ratio:4/5){
+ :root{--bar:calc(78px + env(safe-area-inset-bottom));--hh:calc(71px + env(safe-area-inset-top));--pad:17px}
+ #top{padding-top:env(safe-area-inset-top)}
+ #modes{top:calc(var(--hh) + 11px);height:38px}
+ #modes button{width:72px}
+ #leftSide{top:calc(var(--hh) + 54px)}
+ .skySwitch{min-height:30px;font-size:12px;gap:4px;padding:0 10px}
+ .homeBtn{font-size:11px;padding:0 10px;gap:5px}
+ #steps{--sz:clamp(32px,5.3vh,44px);top:calc(50% + 8px);gap:clamp(6px,1.3vh,12px)}
+ #steps button small{display:none}
+ #steps button:first-child:after{content:none}
+ #steps .library strong{display:none}
+ #moveHelp{left:var(--pad);top:calc(var(--hh) + 123px);bottom:auto}
+ #moveHelp .keyHelp{background:#16345c50}
+ #mobileControls{left:var(--pad);bottom:calc(var(--bar) + 12px);gap:10px}
+ #pad{width:75px;height:75px}
+ #mobileControls button{width:39px}
+ .cornerTools{bottom:calc(var(--bar) + 15px);gap:5px;flex-direction:column;align-items:flex-end}
+ #camBtn{font-size:12px;min-height:32px}
+ #camBtn .ico{width:15px;height:15px}
+ #toolbar{padding:0 var(--pad) env(safe-area-inset-bottom);gap:12px}
+ .transport{gap:11px}#play{width:39px;font-size:14px}
+ #clockLine{gap:4px;font-size:10px}#scoreName{min-width:69px;gap:5px}#scoreName strong{font-size:12px;max-width:95px;letter-spacing:.04em}
+ #scoreName button{gap:1px}
+ #sections{display:none}#trackStrip{height:43px}#timeline{height:34px}
+ #sound #repeat,#sound i{display:none}
+ #sound{font-size:13px}
+ #ticks i{width:4px;height:4px}
+ #head{width:8px;height:8px}
+ #toolbar #sound button{width:26px}
+ .drawer{bottom:var(--bar);left:0;right:0;width:100%;top:auto;height:min(42dvh,448px);border-radius:var(--round) var(--round) 0 0;border-bottom:0}
+ #poseEdit{bottom:calc(51px + env(safe-area-inset-bottom));height:min(43dvh,450px)}
+ .drawerHead{padding:7px 17px}.drawerHead h2{font-size:19px}
+ .drawerHead .explain{display:none}
+ .drawerScroll{padding:8px 17px 16px}.drawerFoot{padding:7px 14px}
+ .tileList{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:9px}
+ .tile{font-size:11px;min-height:54px;gap:4px;border-radius:9px}
+ .tile .ico{width:24px;height:24px}
+ .tile kbd{display:none}
+ .ghost,.wideLine,.gold{min-height:35px;font-size:12px}
+ .opRow button{font-size:11px}
+ .tabs button,.choiceGrid button{font-size:12px}
+ .cornerTools{pointer-events:none}
+ body[data-mode=pose] #toolbar{max-width:100%;bottom:0;background:#0c1931ed;border-top:1px solid #ffffff1f;height:calc(51px + env(safe-area-inset-bottom));justify-content:center;padding:0 12px env(safe-area-inset-bottom)}
+ body[data-mode=pose] #poseBar{width:100%}
+ #poseBar button{flex:1;height:35px}
+ body:not([data-mode=stage]) .cornerTools,body.drawerOpen .cornerTools{top:calc(var(--hh) + 54px);right:var(--pad);bottom:auto!important}
+ body:not([data-mode=stage]) #moveHelp,body.drawerOpen #moveHelp,body.drawerOpen #mobileControls,body.drawerOpen #controlLive{display:none}
+ body:not([data-mode=stage]) .pop-view{right:var(--pad);top:calc(var(--hh) + 93px);bottom:auto}
+ .pop-scene{top:calc(var(--hh) + 93px);left:var(--pad)}
+ .pop-settings{top:var(--hh)}.pop-view{bottom:calc(var(--bar) + 59px)}
+ #toast{top:calc(var(--hh) + 42px);font-size:12px;min-width:170px;padding:10px 14px;text-align:center}
+ .helpBody{gap:24px;padding:16px}
+ .modal .drawerHead{padding:12px 17px}
+ .pin i{width:13px;height:13px}
+ .pin span{left:11px;font-size:10px;top:-10px;border-radius:7px;padding:4px}
+ .modalWrap .modal{max-height:87dvh}
+ .clean #comeBack{right:16px;top:calc(15px + env(safe-area-inset-top))}
+}
+@media(max-height:524px) and (orientation:landscape){
+ :root{--hh:49px;--bar:58px;--pad:18px;--pane:300px}
+ #brand span,#brand .ico,#steps strong,#steps small,#tools #full,#sound #rate,#audioLevel,#keyRow{display:none}
+ #brand h1{font-size:19px}#modes{top:24px}#modes button{width:69px;font-size:13px}
+ #steps{--sz:clamp(26px,8.5vh,42px);top:calc(50% - 18px);gap:5px}
+ #steps button{min-width:0}
+ #steps [data-step=bow],#steps [data-step=kiss]{display:none}
+ #leftSide{top:54px;gap:1px}
+ .skySwitch,.homeBtn,#camBtn{min-height:26px;font-size:11px}
+ #scoreName{gap:4px}
+ #play{width:35px}
+ #camBtn{padding:0 10px}
+ #timeline{height:24px}
+ #moveHelp,.cornerTools{bottom:calc(var(--bar) + 7px)}
+ #mobileControls{bottom:calc(var(--bar) + 8px);gap:8px}
+ #pad{width:65px;height:65px}
+ #pad b{width:31px;height:31px;top:calc(50% - 15.5px);left:calc(50% - 15.5px)}
+ #mobileControls button{width:33px}
+ .drawer,#poseEdit{top:49px;bottom:calc(var(--bar) + 7px);width:var(--pane);right:10px;left:auto;height:auto;border-radius:12px}
+ #poseEdit{bottom:8px}body[data-mode=pose] #toolbar{max-width:calc(100% - var(--pane) - 41px);bottom:3px;background:none}
+ .drawerFoot,.drawerHead{padding:5px 13px}
+ .drawerHead h2{font-size:18px}
+ .drawerScroll{padding:8px 13px}
+ .helpBody{grid-template-columns:1fr 1fr}
+ #toast{font-size:11px}
+ .pop-view{max-height:calc(100% - 86px)}
+ .pop-scene{top:74px;max-height:calc(100% - 92px)}
+ body:not([data-mode=stage]) .cornerTools{right:calc(var(--pane) + 23px);top:55px;bottom:auto}
+}
+@media(pointer:coarse) and (orientation:landscape){#moveHelp{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}}
