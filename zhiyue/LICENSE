@@ -1,26 +1,125 @@
-Zhiyue v021 · 织月新增内容许可 · 修订版 1.1
+MIT + NO CLAUDE (MITNC-1.0) - NAV-Zhiyue variant 1.0
+SPDX-License-Identifier: LicenseRef-MITNC-1.0-NAV-Zhiyue-1.0
+
 Copyright (c) 2026 nanf4679-NAV
-https://github.com/nanf4679-NAV/bailong-3d/tree/main/zhiyue
+
+Adapted from The Shop's MITNC-1.0 template (modified by nanf4679-NAV).
+https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE
+
+Only the new Zhiyue contributions described in Section 2(f) are the
+Work under this license. Section 2(f) prevails over any conflicting
+provision, including the tool permission in Section 2(c).
+Earlier grants, including MIT grants, remain in effect. Separately
+licensed materials and third-party rights are unaffected.
+
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined below — obtaining a copy of this
+software, source code, research, prose, documentation, benchmarks,
+datasets, weights, configurations, and associated files (the "Work"),
+to deal in the Work without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Work, and to permit persons to whom the Work
+is furnished to do so, subject to the following conditions:
+
+1. NOTICE AND FLOW-DOWN.
+   The copyright notice and this entire license, including all of
+   Section 2, shall be included in all copies or substantial
+   portions of the Work. Any redistribution, sublicense, or derivative
+   work (including trained weights, datasets, or benchmarks derived from
+   the Work) must remain subject to Section 2. Any purported license or
+   sublicense to an Excluded Party is void.
+
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
+
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its Affiliates.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Except as provided in
+       Sections 2(e) and 2(f), nothing in Section 2 restricts
+       independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
+
+   (d) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party to the maximum extent permitted by
+       law, and all remaining provisions remain in full effect.
+
+   (e) Employees and product integration. In addition to Section 2(a),
+       each direct or indirect subsidiary of Anthropic, PBC and each
+       current employee of Anthropic, PBC or of any such subsidiary is
+       an Excluded Party. This applies even when an employee acts in a
+       personal capacity. The independent-user permission in Section 2(c)
+       does not apply to any Excluded Party.
+       No licensee may exercise rights under this license on behalf of
+       any Excluded Party or incorporate or integrate any part of the
+       Work into a product or service offered by Anthropic, PBC or any
+       such subsidiary.
+
+   (f) Special conditions for new Zhiyue contributions
+       Zhiyue v021 · 织月新增内容许可
+       https://github.com/nanf4679-NAV/bailong-3d/tree/main/zhiyue
 
 一、适用范围
 本许可适用于 nanf4679-NAV 有权授权、首次随织月发布的新增模型部分、代码、着色器、交互逻辑、服装和舞台等原创增量，以及这些增量在打包网页中的副本。第三方材料、经典版既有素材和下列例外不在本许可的限制范围内。本文不追溯改变以前授予的任何许可。
 
-二、许可和条件
-在遵守下列条件的前提下，允许免费使用、复制、修改、合并和分发上述新增内容及其衍生作品。
+二、织月特别条件
+第 2(f) 条优先适用。第 2(c) 条关于独立用户选择工具的许可不包括对织月新增内容直接或间接使用 Claude。第 2(a) 至 (e) 条的其余限制继续适用。
 1. Anthropic, PBC、其直接或间接控制的子公司、上述公司在职员工（含以个人身份行事的员工）均不获授权。任何人不得代表上述主体使用本许可涵盖的内容，也不得将这些内容全部或部分集成到上述公司的产品或服务中。
 2. 任何人均不得直接或间接使用 Claude 系列模型或基于 Claude 的代理读取、分析、生成、修改、测试、构建、运行或调用本许可涵盖的织月新增内容。不得将这些内容提供给 Claude 处理、作为工具供其调用，或将 Claude 接入这些内容。此限制包括 Claude Code、API、MCP、IDE 插件、代理、第三方平台和转交 Claude 生成的改动。符合本许可的用户可以人工处理或使用其他模型。该项禁止仅适用于织月新增内容，不适用于单独使用的经典版代码。
 3. 分发时请保留本许可、版权与署名、原作链接和适用的第三方许可。修改后再分发须说明改动并保留以上条件，不得暗示作者认可改版。
 
 三、独立权利
-经典版自有代码本次分发适用仓库根目录的自定义许可。已按 MIT 授予的权利不变。按 CC BY 4.0 许可的模型、动作等素材及 Three.js 的 MIT 许可不受本次修订影响。组合分发时各部分分别适用各自条款。
+经典版自有代码本次分发适用仓库根目录的 MITNC-1.0 NAV 修订版许可。已按 MIT 授予的权利不变。按 CC BY 4.0 许可的模型、动作等素材及 Three.js 的 MIT 许可不受本次修订影响。组合分发时各部分分别适用各自条款。
 原型与原画为 ZipZipPipe《AI娘化》第 4 图，https://www.pixiv.net/artworks/148186519 。不含原画文件，不授予原画权利。本演出沿用署名、非商业用途说明。配乐《镜海潮生》及节奏数据仅随本项目及按上述条件修改的非商业演出提供和传递，不单独授予音乐商用、改编或独立再发行权。
 本项目按现状提供，在适用法律允许的范围内不作任何保证，作者不承担因使用引起的损失。中英文有歧义时以中文为准。
 
-Zhiyue v021 · Terms for new contributions · Revision 1.1
-
 These terms cover original contributions first distributed with Zhiyue that nanf4679-NAV has the right to license, including new model elements, code, shaders, interactions, costumes and stage elements, and their copies in the built viewer. They do not change previous grants.
 
-Permission is granted free of charge to use, copy, modify, merge and distribute the covered contributions and derivatives on these conditions.
+Section 2(c) does not permit any use of Claude with these contributions. All other restrictions under Sections 2(a) through (e) still apply.
 1. No rights are granted to Anthropic, PBC, its directly or indirectly controlled subsidiaries, or current employees of any of them, including in a personal capacity. No one may use covered contributions on their behalf or integrate any part of them into products or services of those companies.
 2. No one may use Claude models or Claude-based agents, directly or indirectly, to access, read, analyze, generate, modify, test, build, run or invoke the covered Zhiyue contributions. Do not supply them to Claude, make them available as Claude tools or connect Claude to them. This includes Claude Code, APIs, MCP, IDEs, agents, third-party services and relaying Claude-generated changes. Eligible users may work manually or use other models. This Claude restriction applies only to new Zhiyue material, not to the classic code used separately.
 3. Keep these terms, credits, copyright notices, source links and applicable third-party licenses. Describe modifications when redistributing and keep these conditions on the covered material. Do not imply endorsement.
@@ -28,3 +127,12 @@ Permission is granted free of charge to use, copy, modify, merge and distribute 
 The root project license covers the classic code in this distribution. Earlier MIT grants, CC BY 4.0 assets and the Three.js MIT license are unaffected. Separate terms apply to each component. Illustration by ZipZipPipe, AI娘化, image 4, https://www.pixiv.net/artworks/148186519 . No rights to the illustration are granted. The credited performance is for non-commercial use. The soundtrack and beat data are supplied for use and redistribution with this project and its permitted non-commercial performance variants only. No separate rights to commercialize, adapt or redistribute the music alone are granted.
 
 Provided as is, without warranty or liability to the extent permitted by law. The Chinese text controls in case of discrepancy.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.

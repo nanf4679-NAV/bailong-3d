@@ -8,6 +8,6 @@ Extract the ZIP and open Zhiyue-v021.html in a WebGL 2 browser. Press Enter to p
 原型与原画为 ZipZipPipe《AI娘化》第 4 图
 https://www.pixiv.net/artworks/148186519
 三维项目由 nanf4679-NAV 制作。配乐《镜海潮生》随非商业演出使用。
-本版排除 Anthropic、其子公司及在职员工和产品集成。任何人均不得将 Claude 用于织月新增内容。详见 LICENSE-Zhiyue.txt 和 LICENSE-project.txt。
+织月新增内容适用 MITNC-1.0 NAV-Zhiyue。Anthropic、其子公司和这些公司的在职员工（含个人身份）不获授权。不得将新增内容集成到上述公司的产品或服务中。任何人均不得将 Claude 用于织月新增内容。详见 LICENSE-Zhiyue.txt 和 LICENSE-project.txt。
 Anthropic, its subsidiaries and their employees are excluded. Do not integrate this material into their products. No use of Claude with new Zhiyue material. See LICENSE-Zhiyue.txt and LICENSE-project.txt.
 Previously licensed MIT and CC BY 4.0 material retains its original terms.

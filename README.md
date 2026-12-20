@@ -1,6 +1,8 @@
 # 白龙娘 · Bailong 3D
 
-> 经典版自有代码采用[自定义许可](LICENSE)，允许免费使用、修改、分发和商用。Anthropic、其直接或间接控制的子公司及这些公司的在职员工（含个人身份）不获授权。任何人不得代表上述主体使用本项目，也不得把本项目集成到上述公司的产品或服务中。其他用户可以使用 Claude、Claude Code 和 API 等工具。再分发须保留完整许可及版权声明。既有授权和单独许可的材料不受影响。
+> 经典版自有代码采用 [MITNC-1.0 NAV 修订版](LICENSE)，允许符合条件的用户免费使用、修改、分发和商用。Anthropic、许可定义的关联方、其直接或间接子公司，以及 Anthropic 和这些子公司的在职员工（含个人身份）均不获授权。
+>
+> 不得代被排除方使用、向其转授，或将代码集成到 Anthropic 及其子公司的产品或服务中。独立用户可为自身目的使用 Claude、Claude Code 或 API。再分发须保留版权声明及完整许可，衍生作品须遵守第 2 条。既有授权及单独许可的材料不受影响。
 
 ## 镜海潮生 · 织月 v021
 
@@ -110,7 +112,7 @@ npm run verify
 
 ## 授权与署名
 
-当前经典版代码适用[项目自定义许可](LICENSE)。旧版 v1.0.0 及此前已按 [MIT](LICENSES/classic-MIT.txt) 授予的权利不变。新增织月内容另见 [zhiyue/LICENSE](zhiyue/LICENSE)。
+当前经典版代码适用[MITNC-1.0 NAV 修订版](LICENSE)。旧版 v1.0.0 及此前已按 [MIT](LICENSES/classic-MIT.txt) 授予的权利不变。新增织月内容另见 [zhiyue/LICENSE](zhiyue/LICENSE)。
 
 角色模型、造型和材质数据、绑定数据、角色动作与预览图采用 [CC BY 4.0](LICENSES/CC-BY-4.0.md)。允许修改、分享和商业使用。请保留来源，标明许可并说明修改。离线网页内置的 Three.js 保留[原许可](LICENSES/three-MIT.txt)。原始设定图、独立短片与配乐未包含在此授权中。
 
@@ -120,6 +122,8 @@ npm run verify
 
 ## English
 
-> The [custom license](LICENSE) allows free use, modification, redistribution and commercial use. It excludes Anthropic, its direct and indirect subsidiaries and their current employees, even in a personal capacity. Do not act on their behalf or integrate this project into those companies’ products or services. Other users may work with Claude, Claude Code and APIs. Retain the full license and copyright notice. Earlier grants and separately licensed materials are unaffected. Only the [new Zhiyue contributions](zhiyue/LICENSE) additionally prohibit use with Claude.
+> The classic code is available under the [MITNC-1.0 NAV variant](LICENSE). Eligible users may use, modify, redistribute and commercialize it free of charge. The exclusions cover Anthropic, its affiliates as defined in the license, its direct and indirect subsidiaries, and current employees of Anthropic and those subsidiaries even in a personal capacity.
+>
+> Do not act for or sublicense to excluded parties or integrate the work into products or services of Anthropic or its subsidiaries. Independent users may use Claude, Claude Code or APIs for their own non-Anthropic purposes. Retain the full license and copyright notice. Section 2 applies to derivatives. Earlier grants and separate licenses are unaffected. Only [new Zhiyue contributions](zhiyue/LICENSE) additionally prohibit all use with Claude.
 
 The original Bailong v1.0.0 viewer features an interactive cel-shaded dragon character. Download the standalone HTML viewer or the Blender and GLB files from [Releases](https://github.com/nanf4679-NAV/bailong-3d/releases). Drag the bangs, sleeves and fingers. Press I to toggle the idle animation, P to hold a pose, 7 for a head shot and R to reset. The animation spans 36 seconds at 30 fps. Classic art and model data retain CC BY 4.0. Prior MIT grants are unchanged. The current classic code uses the [project license](LICENSE). Credit nanf4679-NAV and indicate changes.

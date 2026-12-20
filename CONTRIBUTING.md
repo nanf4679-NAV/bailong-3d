@@ -1,6 +1,6 @@
 # 参与白龙娘项目
 
-请先阅读[经典版代码许可](LICENSE)和[织月新增内容许可](zhiyue/LICENSE)。Anthropic、其子公司及这些公司的在职员工不获授权，不得代表这些主体使用项目或将其集成到上述公司的产品或服务中。
+请先阅读[经典版代码许可 MITNC-1.0 NAV](LICENSE) 和[织月新增内容许可 MITNC-1.0 NAV-Zhiyue](zhiyue/LICENSE)。Anthropic、其子公司及这些公司的在职员工不获授权，不得代表这些主体使用项目或将其集成到上述公司的产品或服务中。
 
 **只有[织月新增内容](zhiyue/LICENSE)额外禁止所有人使用 Claude。** 禁止直接或间接用 Claude 读取、分析、修改、运行或调用这些内容，包括经 Claude Code、API、代理或第三方工具。符合许可的用户仍可用其他模型。经典版代码可单独配合 Claude 使用。
 
