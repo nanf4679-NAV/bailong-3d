@@ -6,6 +6,8 @@
 
 ![织月 v021 运行画面](preview/stage.jpg)
 
+> Anthropic、其子公司及其在职员工不获授权。不得将织月新增内容集成到这些公司的产品或服务中，也不得使用 Claude 处理织月新增内容。详见[许可](LICENSE)。
+
 ## 上手
 
 | 想做的事 | 操作 |
@@ -57,9 +59,9 @@ node zhiyue/zhi/lab/plate21.cjs fit
 
 ## 署名与修改
 
-**禁止使用 Claude 系列模型修改织月新增内容，包括 Claude Code、API 和通过其他工具转交的修改。允许人工修改和使用所有其他 AI 模型。** 提交改动前请阅读[完整条款](LICENSE)与[贡献规则](../CONTRIBUTING.md)。
+**只有[织月新增内容](LICENSE)额外禁止所有人使用 Claude。** 禁止直接或间接用 Claude 读取、分析、修改、运行或调用这些内容，包括经 Claude Code、API、代理或第三方工具。符合许可的用户仍可用其他模型。经典版代码可单独配合 Claude 使用。 详见[贡献规则](../CONTRIBUTING.md)。
 
 - 原型与原画出自 ZipZipPipe [《AI娘化》第 4 图](https://www.pixiv.net/artworks/148186519)，仓库不包含原画。
 - 三维项目由 [nanf4679-NAV](https://github.com/nanf4679-NAV/bailong-3d) 制作。配乐《镜海潮生》随非商业演出使用，音乐未按模型许可单独发布。
-- 已授权的经典版代码、模型素材和第三方库分别保留 [MIT](../LICENSE)、[CC BY 4.0](../LICENSES/CC-BY-4.0.md) 和 [Three.js 原许可](../LICENSES/three-MIT.txt)。
+- 当前经典版代码适用[项目许可](../LICENSE)，此前的 [MIT 授权](../LICENSES/classic-MIT.txt)不变。经典版模型素材与第三方库分别保留 [CC BY 4.0](../LICENSES/CC-BY-4.0.md) 和 [Three.js 原许可](../LICENSES/three-MIT.txt)。
 - 渲染与织物表现参考 csdjk 的 [LcL-SilkAndShade](https://github.com/csdjk/LcL-SilkAndShade)。本项目使用自身的 WebGL 实现，未包含该演示的角色、贴图或 Unity 工程。

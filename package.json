@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "白龙娘 · Procedural 3D character, rig, bloom-free cel renderer and interactive idle",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22"
   },

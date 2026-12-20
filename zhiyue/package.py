@@ -9,7 +9,8 @@ archive = here / 'Bailong-Zhiyue-v021.zip'
 files = {
     'Zhiyue-v021.html': here / 'app/Stage21.html',
     'LICENSE-Zhiyue.txt': here / 'LICENSE',
-    'LICENSE-classic-MIT.txt': root / 'LICENSE',
+    'LICENSE-classic-MIT.txt': root / 'LICENSES/classic-MIT.txt',
+    'LICENSE-project.txt': root / 'LICENSE',
     'LICENSE-three-MIT.txt': root / 'LICENSES/three-MIT.txt',
     'LICENSE-CC-BY-4.0.md': root / 'LICENSES/CC-BY-4.0.md',
     'START.txt': here / 'START.txt',

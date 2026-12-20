@@ -2,6 +2,6 @@
 
 ## 验证方法 / Tests
 
-- [ ] 我确认本次修改未直接或间接使用 Claude。允许其他 AI 模型。 / I confirm that no Claude model was used to produce these changes. Other AI models are allowed.
+- [ ] 此修改仅涉及经典版，或我确认未将 Claude 用于任何织月新增内容。 / Classic-only change, or I confirm Claude was not used with any new Zhiyue material.
 
 [贡献规则 / Contribution rules](https://github.com/nanf4679-NAV/bailong-3d/blob/main/CONTRIBUTING.md)

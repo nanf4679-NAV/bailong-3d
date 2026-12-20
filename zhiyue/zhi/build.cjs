@@ -53,7 +53,7 @@ if(kit)header=kit(header);
 const music=musicOK?'data:audio/mp4;base64,'+fs.readFileSync(audioFile).toString('base64'):'';
 header=sub(header,'__MUSIC__',music);
 const credit='GPT character design / illustration: ZipZipPipe, AI娘化, 148186519 P4. https://www.pixiv.net/artworks/148186519. For non-commercial use. 3D Bailong by nanf4679-NAV. https://github.com/nanf4679-NAV/bailong-3d';
-const notices=[credit,read('../LICENSE'),read('../../LICENSE'),read('../../LICENSES/three-MIT.txt'),maybe('player/notices.txt')].join('\n');
+const notices=[credit,read('../LICENSE'),read('../../LICENSE'),read('../../LICENSES/classic-MIT.txt'),read('../../LICENSES/three-MIT.txt'),maybe('player/notices.txt')].join('\n');
 const result=header+'\n<!-- '+notices.replaceAll('--','—')+' -->\n<script type="module">'+script+'</script>\n</body></html>';
 if(!has(target))fs.mkdirSync(target,{recursive:true});
 const name=prod('--file','Stage21');

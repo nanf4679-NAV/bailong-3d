@@ -1,5 +1,7 @@
 # 白龙娘 · Bailong 3D
 
+> 经典版自有代码采用[自定义许可](LICENSE)，允许免费使用、修改、分发和商用。Anthropic、其直接或间接控制的子公司及这些公司的在职员工（含个人身份）不获授权。任何人不得代表上述主体使用本项目，也不得把本项目集成到上述公司的产品或服务中。其他用户可以使用 Claude、Claude Code 和 API 等工具。再分发须保留完整许可及版权声明。既有授权和单独许可的材料不受影响。
+
 ## 镜海潮生 · 织月 v021
 
 [**下载织月离线包**](https://raw.githubusercontent.com/nanf4679-NAV/bailong-3d/main/zhiyue/Bailong-Zhiyue-v021.zip)　·　[操作和构建](zhiyue/README.md)　·　[织月源码](zhiyue/zhi)　·　[许可](zhiyue/LICENSE)
@@ -8,9 +10,9 @@
 
 解压后用桌面 Chrome 或 Edge 打开 `Zhiyue-v021.html`。按 Enter 观看演出，在「织月」里切换九套服装、调整体型，或进入「编舞」安排动作。运行时无需联网。
 
-**禁止使用 Claude 修改织月新增内容，其他 AI 均可使用。** 本仓库不接受用 Claude 制作的修改。详情见[贡献规则](CONTRIBUTING.md)和[织月新增内容许可](zhiyue/LICENSE)。已按 MIT 或 CC BY 4.0 发布的旧内容仍按原许可使用。
+**只有[织月新增内容](zhiyue/LICENSE)额外禁止所有人使用 Claude。** 禁止直接或间接用 Claude 读取、分析、修改、运行或调用这些内容，包括经 Claude Code、API、代理或第三方工具。符合许可的用户仍可用其他模型。经典版代码可单独配合 Claude 使用。 详见[贡献规则](CONTRIBUTING.md)。
 
-**Zhiyue v021** · [Download the offline viewer](https://raw.githubusercontent.com/nanf4679-NAV/bailong-3d/main/zhiyue/Bailong-Zhiyue-v021.zip). Unzip and open `Zhiyue-v021.html` in a WebGL 2 desktop browser. No Claude-assisted changes to new Zhiyue material. Other AI models are welcome. See [terms](zhiyue/LICENSE).
+**Zhiyue v021** · [Download the offline viewer](https://raw.githubusercontent.com/nanf4679-NAV/bailong-3d/main/zhiyue/Bailong-Zhiyue-v021.zip). Unzip and open `Zhiyue-v021.html` in a WebGL 2 desktop browser. No use of Claude with new Zhiyue material. Eligible users may use other models. See [terms](zhiyue/LICENSE).
 
 原型与原画出自 ZipZipPipe [《AI娘化》第 4 图](https://www.pixiv.net/artworks/148186519)。三维项目由 [nanf4679-NAV](https://github.com/nanf4679-NAV) 制作。织月演出保留署名，仅限非商业用途。仓库未附原画。
 
@@ -108,9 +110,9 @@ npm run verify
 
 ## 授权与署名
 
-下列条款适用于经典版 v1.0.0 及原已按这些条款授权的部分。新增织月内容另见 [zhiyue/LICENSE](zhiyue/LICENSE)。
+当前经典版代码适用[项目自定义许可](LICENSE)。旧版 v1.0.0 及此前已按 [MIT](LICENSES/classic-MIT.txt) 授予的权利不变。新增织月内容另见 [zhiyue/LICENSE](zhiyue/LICENSE)。
 
-角色模型、造型和材质数据、绑定数据、角色动作与预览图采用 [CC BY 4.0](LICENSES/CC-BY-4.0.md)。允许修改、分享和商业使用。请保留来源，标明许可并说明修改。项目代码采用 [MIT](LICENSE)。离线网页内置的 Three.js 保留[原许可](LICENSES/three-MIT.txt)。原始设定图、独立短片与配乐未包含在此授权中。
+角色模型、造型和材质数据、绑定数据、角色动作与预览图采用 [CC BY 4.0](LICENSES/CC-BY-4.0.md)。允许修改、分享和商业使用。请保留来源，标明许可并说明修改。离线网页内置的 Three.js 保留[原许可](LICENSES/three-MIT.txt)。原始设定图、独立短片与配乐未包含在此授权中。
 
 可复制以下署名，按实际情况修改最后一项。
 
@@ -118,4 +120,6 @@ npm run verify
 
 ## English
 
-The original Bailong v1.0.0 viewer features an interactive cel-shaded dragon character. Download the standalone HTML viewer or the Blender and GLB files from [Releases](https://github.com/nanf4679-NAV/bailong-3d/releases). Drag the bangs, sleeves and fingers. Press I to toggle the idle animation, P to hold a pose, 7 for a head shot and R to reset. The animation spans 36 seconds at 30 fps. Art and model data are licensed under CC BY 4.0, code under MIT. Credit nanf4679-NAV and indicate changes.
+> The [custom license](LICENSE) allows free use, modification, redistribution and commercial use. It excludes Anthropic, its direct and indirect subsidiaries and their current employees, even in a personal capacity. Do not act on their behalf or integrate this project into those companies’ products or services. Other users may work with Claude, Claude Code and APIs. Retain the full license and copyright notice. Earlier grants and separately licensed materials are unaffected. Only the [new Zhiyue contributions](zhiyue/LICENSE) additionally prohibit use with Claude.
+
+The original Bailong v1.0.0 viewer features an interactive cel-shaded dragon character. Download the standalone HTML viewer or the Blender and GLB files from [Releases](https://github.com/nanf4679-NAV/bailong-3d/releases). Drag the bangs, sleeves and fingers. Press I to toggle the idle animation, P to hold a pose, 7 for a head shot and R to reset. The animation spans 36 seconds at 30 fps. Classic art and model data retain CC BY 4.0. Prior MIT grants are unchanged. The current classic code uses the [project license](LICENSE). Credit nanf4679-NAV and indicate changes.
